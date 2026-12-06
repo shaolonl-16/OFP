@@ -39,7 +39,7 @@ strong{font-weight:650}
 .author p{font-size:14px;line-height:1.5;margin-top:7px;color:#3e4653}
 .author p span{display:block;font-size:12px;color:var(--muted);margin-top:3px}
 .corresponding{font-size:12px;color:var(--muted);margin-top:18px}
-.paper-links{display:flex;justify-content:center;gap:12px;margin-top:21px}
+.paper-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:21px}
 .pill{border-radius:100px;display:inline-flex;align-items:center;gap:9px;padding:9px 22px;font-size:15px;font-weight:550;line-height:1.5;border:1px solid transparent;min-height:44px}
 .pill svg,.copy-button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;stroke-linecap:round}
 .paper-link{background:var(--ink);color:#fff;transition:background .15s}
